@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  height: 882px;
+}
+
+.nav-bar {
+  height: 68px;
+  background: rgba(27, 27, 27, 1);
+
+}
+
+
+
+.links {
+  width: 70%;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0;
+
+  width: 70%;
+}
+
+.logo {
+  width: 30%;
+
+}
+
+
+.logo h2 {
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+  /* change to what you want */
+  color: rgba(255, 103, 9, 1);
+  font-weight: bold;
+  line-height: 1;
+  /* or 1.2 for readability */
+  letter-spacing: 0;
+  width: 111px;
+  height: 36px;
+
+  opacity: 1;
+
+}
+
+.bodynav {
+  height: calc(882px - 68px);
+
+  background:
+    /* dark overlays first */
+    linear-gradient(0deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    linear-gradient(90deg,
+      rgba(0, 0, 0, 0.66) 0%,
+      rgba(0, 0, 0, 0.623762) 9.34%,
+      rgba(0, 0, 0, 0.564755) 18.51%,
+      rgba(0, 0, 0, 0.329603) 49.94%,
+      rgba(0, 0, 0, 0.516592) 78.27%,
+      rgba(0, 0, 0, 0.601088) 89.24%,
+      rgba(0, 0, 0, 0.66) 100%),
+    url("imgs/6cea4a1fa3aa929a406486126931b52179724c53.jpg");
+
+  background-position: center center;
+  background-size: cover;
+
+  background-repeat: no-repeat;
+}
+
+
+.overFlowParagraph {
+  width: 357px;
+  height: 471px;
+
+  opacity: 1;
+  /* top: 161.8px;
+left: 149px; */
+  border-width: 17px;
+  border: 17px solid rgba(254, 254, 254, 0.2)
+}
+
+.headerOverflow {
+  color: rgba(255, 255, 255, 1);
+  width: 198px;
+  height: 30px;
+  /* angle: 0 deg; */
+  opacity: 1;
+
+  border-bottom: 4px solid rgba(255, 103, 9, 1);
+
+
+  font-family: "Poppins", sans-serif;
+  /* fallback added */
+  font-weight: 600;
+  /* 600 = SemiBold */
+  font-style: normal;
+  /* SemiBold is weight, not style */
+  font-size: 20px;
+  line-height: 1;
+  /* 100% = 1 (unitless is better) */
+  letter-spacing: 0;
+  /* 0% = 0 */
+
+
+}
+
+.OverOfHeader {
+  font-family: "Dela Gothic One", cursive;
+  /* fallback added */
+  font-weight: 400px;
+  /* Regular */
+  font-style: normal;
+  /* "Regular" → normal */
+  font-size: 60px;
+  line-height: 82px;
+  /* matches your spec */
+  letter-spacing: 0;
+  /* 0% → just 0 */
+
+  /* Text decoration */
+
+
+  /* Background */
+  color: rgba(255, 103, 9, 1);
+  text-wrap: nowrap;
+}
+
+.OverOfHeader span {
+  text-decoration: underline;
+  /* adds underline */
+  text-decoration-style: solid;
+
+
+  /* offset (px, em) not % */
+  text-decoration-thickness: 4px;
+  /* "0%" not valid → use auto or px */
+}
+
+.paraofheader {
+  text-wrap: nowrap;
+  width: 473px;
+  /* added px */
+  height: 60px;
+  /* added px */
+  transform: rotate(0deg);
+  /* angle → transform */
+  opacity: 1;
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  /* Regular = 400 */
+  font-style: normal;
+  /* "Regular" → normal */
+  font-size: 16px;
+  font-size: 20px;
+  /* replace placeholder */
+  line-height: 1.5;
+  /* 100% = 1 */
+  letter-spacing: 0;
+  color: rgba(255, 255, 255, 1);
+}
+
+.overFlowParagraph button {
+
+    width: 156px;
+    height: 47px;
+    opacity: 1;
+    border-width: 2px;
+    border: 2px solid rgba(80, 80, 79, 1);
+    padding: 10px 24px;
+    /* shorthand for top/bottom 10px, left/right 24px */
+    gap: 10px;
+    /* only works if it's flexbox/grid parent */
+    transform: rotate(0deg);
+    /* instead of "angle" */
+    border-radius: 0%; 
+  
+}
